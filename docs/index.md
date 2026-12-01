@@ -1,6 +1,6 @@
 # Ortus
 
-Ortus is a workspace an organisation runs itself: mail, calendar and contacts, files, documents, chat, calls, tasks, approvals and records, with sign-in, policy and audit for the whole organisation. It is one program; it runs on one machine or on Kubernetes, and every part of it is open source under MIT or Apache-2.0.
+Ortus is a workspace an organisation runs itself: mail, calendar and contacts, files, documents, chat and calls, with sign-in, policy and audit for the whole organisation. Tasks, approvals and records come with it, switched off until an administrator turns them on. It is one program; it runs on one machine or on Kubernetes, and every part of it is open source under MIT or Apache-2.0.
 
 - [Install on one machine](install.html): Linux with systemd, SQLite and a directory of files.
 - [Install on Kubernetes](kubernetes.html): the chart, PostgreSQL and S3.

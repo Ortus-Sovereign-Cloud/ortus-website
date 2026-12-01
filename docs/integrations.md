@@ -4,7 +4,7 @@
 
 ## Webhooks
 
-An owner adds a webhook with an address and the events it hears of: `record.filed`, `approval.done`, `document.signed`, `task.created`, `person.invited`, `person.joined`, `person.removed`, `backup.restored`. Each event is posted as JSON:
+An owner adds a webhook with an address and the events it hears of: `person.invited`, `person.joined`, `person.removed`, `backup.restored`, and, when tasks, approvals and records are switched on, `record.filed`, `approval.done`, `document.signed`, `task.created`. Each event is posted as JSON:
 
 ```json
 {"event": "record.filed", "id": 1234, "at": 1795197600000, "target": "case-17", "detail": {"record": "r1"}}
@@ -17,7 +17,7 @@ The same as an API call:
 ```sh
 curl -X POST https://ortus.ministry.example/api/v1/admin/webhooks \
   -H 'Authorization: Bearer <session token>' -H 'X-Requested-With: ortus' -H 'Content-Type: application/json' \
-  -d '{"name":"Cases","url":"https://cases.ministry.example/hook","events":["record.filed","approval.done"]}'
+  -d '{"name":"Directory","url":"https://directory.ministry.example/hook","events":["person.joined","person.removed"]}'
 ```
 
 ## The directory
